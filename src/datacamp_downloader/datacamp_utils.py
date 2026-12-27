@@ -2,6 +2,7 @@ import re
 import sys
 import time
 from pathlib import Path
+from typing import Optional
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.common.action_chains import ActionChains
 from selenium.webdriver.support.ui import WebDriverWait
@@ -33,6 +34,7 @@ from .helper import (
     print_progress,
     save_text,
 )
+from .inspect_utils import format_inspect_report
 from .json_fetch import JsonFetchError
 from .templates.course import Chapter, Course
 from .templates.exercise import Exercise
@@ -684,6 +686,98 @@ class Datacamp:
         if "error" in res:
             raise ValueError(f"Cannot get exercise with id: {id}.")
         return Exercise(**res)
+
+    def _resolve_course_id(self, course_id: str) -> int:
+        """Accept API id or 1-based index from `datacamp courses` table."""
+        if not str(course_id).isnumeric():
+            raise ValueError(f"Invalid course id: {course_id}")
+        n = int(course_id)
+        if self.courses:
+            by_order = self.get_course_by_order(n)
+            if by_order:
+                return by_order.id
+        return n
+
+    @login_required
+    @animate_wait
+    @try_except_request
+    def inspect_course(
+        self,
+        course_id: str,
+        deep: bool = False,
+        all_keys: bool = False,
+        json_out: Optional[Path] = None,
+        max_chapters: int = None,
+    ):
+        import json
+
+        api_id = self._resolve_course_id(course_id)
+        course = self.session.get_json(COURSE_DETAILS_API.format(id=api_id))
+        if "error" in course:
+            Logger.error(f"Course {api_id} not found.")
+            return
+
+        samples = {}
+        if deep:
+            chapters = course.get("chapters") or []
+            if max_chapters is not None:
+                chapters = chapters[:max_chapters]
+            for ch in chapters:
+                ch_id = ch.get("id")
+                ch_num = ch.get("number", "?")
+                if not ch_id:
+                    continue
+                try:
+                    progress = self.session.get_json(
+                        PROGRESS_API.format(course_id=api_id, chapter_id=ch_id)
+                    )
+                except JsonFetchError:
+                    continue
+                if "error" in progress:
+                    continue
+                video_raw = None
+                exercise_raw = None
+                for entry in progress:
+                    ex_id = entry.get("exercise_id")
+                    if not ex_id:
+                        continue
+                    try:
+                        raw = self.session.get_json(
+                            EXERCISE_DETAILS_API.format(id=ex_id)
+                        )
+                    except JsonFetchError:
+                        continue
+                    if raw.get("type") == "VideoExercise":
+                        key = (raw.get("data") or {}).get("projector_key")
+                        if key and not video_raw:
+                            try:
+                                video_raw = self.session.get_json(
+                                    VIDEO_DETAILS_API.format(hash=key)
+                                )
+                            except JsonFetchError:
+                                pass
+                    elif not exercise_raw:
+                        exercise_raw = raw
+                    if video_raw and exercise_raw:
+                        break
+                label = f"chapter_{ch_num}"
+                if exercise_raw:
+                    samples[f"{label}_exercise"] = exercise_raw
+                if video_raw:
+                    samples[f"{label}_video"] = video_raw
+
+        if json_out:
+            payload = {"course": course, "samples": samples}
+            json_out = Path(json_out)
+            json_out.write_text(
+                json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8"
+            )
+            Logger.info(f"Wrote raw JSON to {json_out.absolute()}")
+
+        report = format_inspect_report(
+            api_id, course, samples=samples if deep else None, show_all_keys=all_keys
+        )
+        print(report)
 
     @try_except_request
     def _get_course(self, id):

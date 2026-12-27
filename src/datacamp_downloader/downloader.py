@@ -180,6 +180,47 @@ def download(
 
 
 @app.command()
+def inspect(
+    course_id: str = typer.Argument(
+        ...,
+        help="Course API id, or 1-based ID from `datacamp courses` if you listed courses first.",
+    ),
+    deep: bool = typer.Option(
+        False,
+        "--deep",
+        "-d",
+        help="Fetch sample exercise and video JSON per chapter (slower).",
+    ),
+    all_keys: bool = typer.Option(
+        False,
+        "--all-keys",
+        "-k",
+        help="List every dotted key path in the API response.",
+    ),
+    json_out: Optional[Path] = typer.Option(
+        None,
+        "--json",
+        "-j",
+        help="Write full course (+ samples if --deep) JSON to this file.",
+    ),
+    max_chapters: Optional[int] = typer.Option(
+        None,
+        "--max-chapters",
+        "-m",
+        help="With --deep, only sample this many chapters (default: all).",
+    ),
+):
+    """Show course/chapter fields available from the API (notes, descriptions, scripts)."""
+    datacamp.inspect_course(
+        course_id,
+        deep=deep,
+        all_keys=all_keys,
+        json_out=json_out,
+        max_chapters=max_chapters,
+    )
+
+
+@app.command()
 def reset():
     """Restart the session."""
     active_session.reset()

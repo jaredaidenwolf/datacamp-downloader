@@ -1,0 +1,491 @@
+{
+  "course": {
+    "id": 32623,
+    "title": "Working with the OpenAI API",
+    "description": "Over recent years, OpenAI has emerged as a market leader in creating AI models, such as GPT-4o, and releasing them to the wider community in applications like ChatGPT. These models can transform not only the way you work but also the products and services that businesses provide to customers. To begin extracting business value from OpenAI's models, you'll need to learn to work with their Application Programming Interface, or API. In this course, you'll gain hands-on experience working with the OpenAI API in Python, and will explore the wide range of functionality that the API provides. By the end of the course, you'll have the skills and knowledge needed to leverage the power of the OpenAI API to develop solutions to real-world problems.\n\nThe videos contain live transcripts, which can be accessed by clicking \"Show transcript\" at the bottom left of the videos.\n\nThe course glossary can be found on the right in the resources section.\n\nTo obtain CPE credits you need to complete the course and reach a score of 70% on the qualified assessment. You can navigate to the assessment by clicking on the CPE credits callout on the right.",
+    "short_description": "Start your journey developing AI-powered applications with the OpenAI API. Learn about the functionality that underpins popular AI applications like ChatGPT.",
+    "author_field": null,
+    "author_bio": null,
+    "author_image": "placeholder.png",
+    "nb_of_subscriptions": 129054,
+    "slug": "working-with-the-openai-api",
+    "image_url": "https://assets.datacamp.com/production/default/shields/placeholder.png",
+    "image_thumbnail_url": "https://assets.datacamp.com/production/default/shields/placeholder.png",
+    "last_updated_on": "17/05/2026",
+    "link": "https://www.datacamp.com/courses/working-with-the-openai-api",
+    "should_cache": true,
+    "type": "datacamp",
+    "difficulty_level": 1,
+    "state": "live",
+    "university": null,
+    "sharing_links": {
+      "twitter": "http://bit.ly/1eWTMJh",
+      "facebook": "http://bit.ly/1iS42Do"
+    },
+    "marketing_video": "",
+    "programming_language": "python",
+    "paid": true,
+    "xp": 2400,
+    "topic_id": 16,
+    "technology_id": 25,
+    "reduced_outline": null,
+    "runtime_config": null,
+    "lti_only": false,
+    "instructors": [
+      {
+        "id": 2513855,
+        "marketing_biography": "AI Curriculum Manager, DataCamp",
+        "biography": "James is a Curriculum Manager at DataCamp, where he collaborates with experts from industry and academia to create courses on AI, data science, and analytics. He has led nine DataCamp courses on diverse topics in Python, R, AI developer tooling, and Google Sheets. He has a Master's degree in Physics and Astronomy from Durham University, where he specialized in high-redshift quasar detection. In his spare time, he enjoys restoring retro toys and electronics.<br /> <br /><a href=\"https://www.linkedin.com/in/jameschapman5/\">Follow James on LinkedIn</a><br /> <br />",
+        "avatar_url": "https://assets.datacamp.com/authors/avatars/000/002/582/square/20210323_102554_small2.jpg?1705586726",
+        "full_name": "James Chapman",
+        "instructor_path": "/instructors/james-datacamp",
+        "for_variant": "traditional"
+      },
+      {
+        "id": 10652566,
+        "marketing_biography": "Chief Technology Officer, DataCamp",
+        "biography": "DataCamp Chief Technology Officer and General Manager of Learning Platform. In my role, I manage the teams focused on building the technology as well as the curriculum that powers DataCamp learners' experience.",
+        "avatar_url": "https://assets.datacamp.com/authors/avatars/000/003/011/square/image.jpeg?1705586869",
+        "full_name": "Eduardo Oliveira",
+        "instructor_path": "/instructors/eduardo-oliveira",
+        "for_variant": "traditional"
+      }
+    ],
+    "collaborators": [
+      {
+        "avatar_url": "https://assets.datacamp.com/authors/avatars/000/000/874/square/CleanShot_2026-04-06_at_11.42.42_2x.png?1775490279",
+        "full_name": "Amy Peterson",
+        "for_variant": "traditional"
+      },
+      {
+        "avatar_url": "https://assets.datacamp.com/users/avatars/014/780/775/square/%D0%9E%D0%B1%D1%8C%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9A%D0%BE%D0%BD%D0%BA%D0%B8%D0%BD_%281%29.jpg?1711368550",
+        "full_name": "Stan Konkin",
+        "for_variant": "traditional"
+      }
+    ],
+    "datasets": [
+      {
+        "asset_url": "https://assets.datacamp.com/production/repositories/6309/datasets/8d001e2f6fcb360c93cb28ea07d41a6a81c71451/Working with the OpenAI API.pdf",
+        "name": "Course Glossary: Working with the OpenAI API"
+      }
+    ],
+    "tracks": [
+      {
+        "path": "/tracks/associate-ai-engineer-for-developers",
+        "title_with_subtitle": "Associate AI Engineer for Developers"
+      },
+      {
+        "path": "/tracks/developing-ai-applications",
+        "title_with_subtitle": "Developing AI Applications"
+      },
+      {
+        "path": "/tracks/openai-fundamentals",
+        "title_with_subtitle": "OpenAI Fundamentals"
+      }
+    ],
+    "prerequisites": [
+      {
+        "path": "/courses/intermediate-python",
+        "title": "Intermediate Python"
+      }
+    ],
+    "time_needed_in_hours": 3,
+    "seo_title": "Working with the OpenAI API",
+    "seo_description": "Start your journey developing AI-powered applications with the OpenAI API. Learn about the functionality that underpins popular AI applications like ChatGPT.",
+    "archived_at": null,
+    "original_image_url": "https://assets.datacamp.com/production/default/shields/placeholder.png",
+    "external_slug": "working-with-the-openai-api",
+    "mobile_enabled": true,
+    "case_study": false,
+    "difficulty_level_hardcoded": false,
+    "long_description": "<h2>Discover How to Access AI Models from the OpenAI API</h2>\nOver recent years, OpenAI has emerged as a market leader in creating AI models, such as GPT-4o, and releasing them to the wider community through applications like ChatGPT. These models can transform not only the way you work but also the products and services that businesses provide to customers.\n<br><br>\nTo begin extracting business value from OpenAI's models, you'll need to learn to work with their Application Programming Interface, or API. Throughout the course, you'll learn to use Python code to send requests to use OpenAI's models.\n<br><br>\n<h2>Solve Real-World Problems Using AI Models</h2>\nThe AI models accessible through the OpenAI API have a wide range of potential applications. In this course, you'll use AI to generate and transform text content, perform sentiment analysis, and categorization.\n<br><br>\n<h2>Begin Developing AI Applications</h2>\nAs AI becomes more accessible to individuals and organizations, the bar for developing AI-driven product features and automations continues to fall. Right now, every organization has the capability to begin using AI to streamline business processes and develop more personalized customer experiences. The OpenAI API provides easy access for software engineers and developers to start integrating AI into new applications and systems.",
+    "industry_ids": [],
+    "audio_recorders": [
+      {
+        "avatar_url": "https://assets.datacamp.com/authors/avatars/000/002/582/square/20210323_102554_small2.jpg?1705586726",
+        "full_name": "James Chapman",
+        "for_variant": "traditional"
+      }
+    ],
+    "content_area": "Artificial Intelligence",
+    "is_labeled_as_new": null,
+    "tier": null,
+    "private": false,
+    "private_access": {},
+    "hide_openai_branding": true,
+    "content_updated_at": "2026-02-12T14:18:04Z",
+    "learning_objectives": [
+      "Identify the core components of the OpenAI API, including roles, endpoints, and authentication requirements.",
+      "Recognize the differences between zero-shot, one-shot, and few-shot prompting strategies.",
+      "Define key parameters such as temperature and max_completion_tokens and assess their impact on model outputs.",
+      "Distinguish between user, assistant, and system roles in structuring effective conversations with the API.",
+      "Evaluate the cost structure of API usage by calculating input and output token charges."
+    ],
+    "cpe_credits": 1.8,
+    "duration_minutes": 180,
+    "content_branding": "DataCamp",
+    "has_variant_traditional": true,
+    "has_variant_ai_native": false,
+    "description_ai_native": null,
+    "short_description_ai_native": null,
+    "duration_minutes_ai_native": null,
+    "duration_minutes_ai_native_margin": null,
+    "credit_price_ai_native": null,
+    "has_practice": true,
+    "chapters": [
+      {
+        "id": 108725,
+        "title_meta": null,
+        "title": "Introduction to the OpenAI API",
+        "description": "Harness the power of AI from OpenAI's models by creating requests to their API with just a few lines of code. Discover the wide range of capabilities available via the OpenAI API.",
+        "number": 1,
+        "slug": "introduction-to-the-openai-api",
+        "nb_exercises": 7,
+        "badge_completed_url": "https://assets.datacamp.com/production/default/badges/missing.png",
+        "badge_uncompleted_url": "https://assets.datacamp.com/production/default/badges/missing_unc.png",
+        "last_updated_on": "12/02/2026",
+        "slides_link": "https://assets.datacamp.com/production/repositories/6309/datasets/3cbc676c60957319b55c3c27ada2f57cd5ea1438/chapter1.pdf",
+        "free_preview": true,
+        "xp": 550,
+        "number_of_videos": 2,
+        "has_practice": true,
+        "exercises": [
+          {
+            "type": "VideoExercise",
+            "title": "What is the OpenAI API?",
+            "aggregate_xp": 50,
+            "number": 1,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/introduction-to-the-openai-api?ex=1",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "ChatExercise",
+            "title": "Applications built on the OpenAI API",
+            "aggregate_xp": 50,
+            "number": 2,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/introduction-to-the-openai-api?ex=2",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Your first OpenAI API request!",
+            "aggregate_xp": 100,
+            "number": 3,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/introduction-to-the-openai-api?ex=3",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "VideoExercise",
+            "title": "Making requests to the OpenAI API",
+            "aggregate_xp": 50,
+            "number": 4,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/introduction-to-the-openai-api?ex=4",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Building an OpenAI API request",
+            "aggregate_xp": 100,
+            "number": 5,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/introduction-to-the-openai-api?ex=5",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Specifying an OpenAI model",
+            "aggregate_xp": 100,
+            "number": 6,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/introduction-to-the-openai-api?ex=6",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Digging into the response",
+            "aggregate_xp": 100,
+            "number": 7,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/introduction-to-the-openai-api?ex=7",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          }
+        ]
+      },
+      {
+        "id": 108726,
+        "title_meta": null,
+        "title": "Prompting OpenAI Models",
+        "description": "OpenAI's GPT series of language models have created headlines the world over. In this chapter, you'll generate and refine text, classify content with AI,  analyze sentiment,  and explore shot prompting to optimize response outputs.",
+        "number": 2,
+        "slug": "prompting-openai-models",
+        "nb_exercises": 11,
+        "badge_completed_url": "https://assets.datacamp.com/production/default/badges/missing.png",
+        "badge_uncompleted_url": "https://assets.datacamp.com/production/default/badges/missing_unc.png",
+        "last_updated_on": "12/02/2026",
+        "slides_link": "https://projector-video-pdf-converter.datacamp.com/32623/chapter2.pdf",
+        "free_preview": null,
+        "xp": 950,
+        "number_of_videos": 3,
+        "has_practice": true,
+        "exercises": [
+          {
+            "type": "VideoExercise",
+            "title": "Summarizing and editing text",
+            "aggregate_xp": 50,
+            "number": 1,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=1",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Find and replace",
+            "aggregate_xp": 100,
+            "number": 2,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=2",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Text summarization",
+            "aggregate_xp": 100,
+            "number": 3,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=3",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Calculating the cost",
+            "aggregate_xp": 100,
+            "number": 4,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=4",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "VideoExercise",
+            "title": "Text generation",
+            "aggregate_xp": 50,
+            "number": 5,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=5",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Content generation",
+            "aggregate_xp": 100,
+            "number": 6,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=6",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Generating a product description",
+            "aggregate_xp": 100,
+            "number": 7,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=7",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "VideoExercise",
+            "title": "Shot prompting",
+            "aggregate_xp": 50,
+            "number": 8,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=8",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Zero-shot prompting with reviews",
+            "aggregate_xp": 100,
+            "number": 9,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=9",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "One-shot prompting: will it be enough?",
+            "aggregate_xp": 100,
+            "number": 10,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=10",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Few-shot prompting: all the examples!",
+            "aggregate_xp": 100,
+            "number": 11,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/prompting-openai-models?ex=11",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          }
+        ]
+      },
+      {
+        "id": 108727,
+        "title_meta": null,
+        "title": "Building Conversations with the OpenAI API",
+        "description": "Time to create your very own AI-powered chatbot! You'll learn how to write effective system messages, provide examples in the form of user and assistant messages, and integrate a message history to retain context between prompts.",
+        "number": 3,
+        "slug": "building-conversations-with-the-openai-api",
+        "nb_exercises": 11,
+        "badge_completed_url": "https://assets.datacamp.com/production/default/badges/missing.png",
+        "badge_uncompleted_url": "https://assets.datacamp.com/production/default/badges/missing_unc.png",
+        "last_updated_on": "12/02/2026",
+        "slides_link": "https://projector-video-pdf-converter.datacamp.com/32623/chapter3.pdf",
+        "free_preview": null,
+        "xp": 900,
+        "number_of_videos": 4,
+        "has_practice": true,
+        "exercises": [
+          {
+            "type": "VideoExercise",
+            "title": "Chat roles and system messages",
+            "aggregate_xp": 50,
+            "number": 1,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=1",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Utilizing systems messages",
+            "aggregate_xp": 100,
+            "number": 2,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=2",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Adding guardrails",
+            "aggregate_xp": 100,
+            "number": 3,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=3",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "VideoExercise",
+            "title": "Utilizing the assistant role",
+            "aggregate_xp": 50,
+            "number": 4,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=4",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "DragAndDropExercise",
+            "title": "Structuring chat messages",
+            "aggregate_xp": 100,
+            "number": 5,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=5",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Adding assistant messages",
+            "aggregate_xp": 100,
+            "number": 6,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=6",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "More assistant messages!",
+            "aggregate_xp": 100,
+            "number": 7,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=7",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "VideoExercise",
+            "title": "Multi-turn conversations with GPT",
+            "aggregate_xp": 50,
+            "number": 8,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=8",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Creating a conversation history",
+            "aggregate_xp": 100,
+            "number": 9,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=9",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "SingleProcessExercise",
+            "title": "Creating an AI chatbot",
+            "aggregate_xp": 100,
+            "number": 10,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=10",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          },
+          {
+            "type": "VideoExercise",
+            "title": "Congratulations!",
+            "aggregate_xp": 50,
+            "number": 11,
+            "url": "https://campus.datacamp.com/courses/working-with-the-openai-api/building-conversations-with-the-openai-api?ex=11",
+            "exercise_image": null,
+            "programming_language": null,
+            "runtime_config": null
+          }
+        ]
+      }
+    ],
+    "chapters_ai_native": [],
+    "course_resources": [],
+    "translated_course_id": 32623,
+    "restricted": false,
+    "restricted_reasons": []
+  },
+  "samples": {}
+}
